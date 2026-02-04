@@ -1,1 +1,2 @@
 services-archive/*.zip filter=lfs diff=lfs merge=lfs -text
+services-extracted/** filter=lfs diff=lfs merge=lfs -text
